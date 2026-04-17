@@ -82,6 +82,14 @@ logseq.useSettingsSchema(settings)
 .ls-page-title.title {
   direction: rtl;
 }
+.content .katex,
+.content .katex-html,
+.content .katex-display,
+.content .katex-mathml {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: embed;
+}
   `,
       });
       isOn = false;
